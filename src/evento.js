@@ -10,8 +10,8 @@ export default {
   duracionMin: 60,
   lugar: 'Capilla del Barrio Cerro Moreno',
   direccion: 'Los Cipreses 047',
-  ciudad: null,         // 'Antofagasta': al ponerla aparece el botón Cómo llegar
-  mapa: null,           // o pega aquí el enlace exacto de Google Maps
+  ciudad: 'Antofagasta',
+  mapa: 'https://maps.app.goo.gl/s1nw1QPgq1o7Fzam7',           // o pega aquí el enlace exacto de Google Maps
   entrada: null,        // 'Entrada liberada'
 
   // Dónde llegan las confirmaciones (ver LEEME.md). Basta con uno de los dos.
@@ -19,5 +19,5 @@ export default {
   whatsapp: null,       // número con código de país, solo dígitos: '56912345678'
 
   // Dirección pública del sitio, sin barra final. Necesaria para la imagen previa en WhatsApp.
-  sitio: null,          // 'https://mi-invitacion.netlify.app'
+  sitio: 'https://una-noche-en-belen.vercel.app',          // 'https://mi-invitacion.netlify.app'
 }
